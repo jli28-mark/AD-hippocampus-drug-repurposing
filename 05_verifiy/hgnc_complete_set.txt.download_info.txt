@@ -1,0 +1,2 @@
+Downloaded_UTC: 2026-11-25 18:41:53 UTC
+URL: https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
